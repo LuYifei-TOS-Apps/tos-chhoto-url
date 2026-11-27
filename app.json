@@ -1,0 +1,26 @@
+{
+  "id": "chhoto-url",
+  "recipe": "chhoto-url-v1",
+  "version": "7.11.10.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-chhoto-url#readme",
+  "official": "https://github.com/SinTan1729/chhoto-url",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Chhoto URL",
+      "auth": "Chhoto URL contributors",
+      "descript": "Create and manage short links on your NAS.",
+      "important": "Read the initial password from the app data directory. Use HTTPS to access the app outside your private network.",
+      "release_note": "Initial TOS package for Chhoto URL 7.11.10."
+    },
+    "zh-cn": {
+      "name": "Chhoto URL",
+      "auth": "Chhoto URL 贡献者",
+      "descript": "在 NAS 上创建并管理短链接。",
+      "important": "从应用数据目录读取初始密码。在私有网络之外通过 HTTPS 访问。",
+      "release_note": "Chhoto URL 7.11.10 的首个 TOS 安装包。"
+    }
+  }
+}
